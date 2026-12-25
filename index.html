@@ -639,32 +639,29 @@
         }
 
         .project-list {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 18px;
+            border-top: 1px solid var(--border);
         }
 
         .project {
-            position: relative;
-            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-            gap: 18px;
-            min-height: 210px;
-            padding: 24px;
-            background: var(--surface);
-            border: 1px solid var(--border);
-            transition: opacity 0.8s ease, transform 0.8s ease, box-shadow 0.3s ease, translate 0.3s ease;
+            display: grid;
+            grid-template-columns: 65px 1fr 150px 30px;
+            align-items: center;
+            gap: 20px;
+            padding: 30px 10px;
+            border-bottom: 1px solid var(--border);
+            transition: background 0.3s, padding 0.3s;
         }
 
         .project:hover {
-            translate: 0 -4px;
-            box-shadow: 0 12px 28px rgba(30, 36, 43, 0.07);
+            background: rgba(200, 226, 240, 0.2);
+            padding-left: 20px;
+            padding-right: 20px;
         }
 
-        .project:focus-visible {
-            outline: 2px solid #779caf;
-            outline-offset: 3px;
+        .project-number {
+            font-family: var(--mono);
+            color: var(--muted);
+            font-size: 0.75rem;
         }
 
         .project h3 {
@@ -683,13 +680,9 @@
             font-family: var(--mono);
             font-size: 0.65rem;
             color: var(--muted);
-            margin-top: auto;
         }
 
         .project-arrow {
-            position: absolute;
-            top: 20px;
-            right: 24px;
             font-size: 1.3rem;
             transition: transform 0.3s;
         }
@@ -697,19 +690,6 @@
         .project:hover .project-arrow {
             transform: translate(4px, -4px);
         }
-
-        @media (max-width: 600px) {
-            .project-list {
-                grid-template-columns: 1fr;
-                gap: 12px;
-            }
-
-            .project {
-                min-height: 180px;
-                padding: 20px;
-            }
-        }
-
 
         /* =================================
            07. CREATIVE JOURNAL
@@ -962,6 +942,15 @@
                 font-size: 1.4rem;
             }
 
+            .project {
+                grid-template-columns: 35px 1fr 25px;
+                gap: 12px;
+            }
+
+            .project-type {
+                display: none;
+            }
+
             .project h3 {
                 font-size: 1.25rem;
             }
@@ -1037,69 +1026,6 @@
             }
         }
 
-        /* =================================
-           COLOR THEME — remove this block to restore the previous palette
-        ================================= */
-
-        :root {
-            --background: #e5e7eb;
-            --surface: #d3e2ee;
-            --text: #243447;
-            --muted: #46596b;
-            --blue: #c1d8eb;
-            --green: #bededb;
-            --yellow: #cbd3ee;
-            --border: #b9c3ce;
-            --accent: #286b78;
-        }
-
-        body {
-            background: var(--background);
-        }
-
-        header {
-            background: rgba(229, 231, 235, 0.94);
-        }
-
-        .brand span, .hero h1 .italic, .philosophy h2 span {
-            color: #326f7b;
-        }
-
-        .button-dark {
-            background: #285d69;
-        }
-
-        .button-dark:hover {
-            background: #347986;
-        }
-
-        .education-card {
-            background: #d3e2ee;
-        }
-
-        .quote {
-            background: #c5ddda;
-            border-left-color: #46838a;
-        }
-
-        .exploration-card.blue { background: #c1d8eb; }
-        .exploration-card.green { background: #bededb; }
-        .exploration-card.yellow { background: #cbd3ee; }
-        .exploration-card.white { background: #cbdde8; }
-
-        .project {
-            background: #c1d8eb;
-            border-color: #a9c3d6;
-        }
-
-        .project:nth-child(2) { background: #bededb; }
-        .project:nth-child(3) { background: #cbd3ee; }
-        .project:nth-child(4) { background: #cbdde8; }
-
-        .photography-intro { background: #cbd3ee; }
-        .gallery-frame { background: #c2cbd4; }
-        .gallery-photo { background: #d3e2ee; }
-        .philosophy { background: #c5ddda; }
     </style>
 </head>
 
@@ -1587,6 +1513,8 @@
                     <a href="https://github.com/tahalaxmidharr/RAG" class="project reveal" target="_blank"
                     rel="noopener noreferrer">
 
+                        <span class="project-number">01</span>
+
                         <div>
                             <h3>Retrieval Augmented Generation</h3>
 
@@ -1607,6 +1535,8 @@
 
                     <a href="https://github.com/tahalaxmidharr/Autonomous-Shopping-Cart-WRO-Project" class="project reveal" target="_blank"
                     rel="noopener noreferrer">
+
+                        <span class="project-number">02</span>
 
                         <div>
                             <h3>Autonomous Shopping Cart</h3>
@@ -1631,6 +1561,8 @@
                     <a href="https://github.com/tahalaxmidharr/Ultrasonic-Radar-System" class="project reveal"  target="_blank"
                     rel="noopener noreferrer">
 
+                        <span class="project-number">03</span>
+
                         <div>
                             <h3>Ultrasonic Radar System</h3>
 
@@ -1652,6 +1584,8 @@
 
                     <a href="https://github.com/tahalaxmidharr/iupac-nomenclature-webapp-for-organic-compounds" class="project reveal"  target="_blank"
                     rel="noopener noreferrer" >
+
+                        <span class="project-number">04</span>
 
                         <div>
                             <h3>Organic Nomenclature App</h3>
@@ -1675,6 +1609,8 @@
 
                     <a href="https://github.com/tahalaxmidharr/Quadratic-Equation-Solver" class="project reveal" target="_blank"
                     rel="noopener noreferrer">
+
+                        <span class="project-number">05</span>
 
                         <div>
                             <h3>Quadratic Equation Solver</h3>
