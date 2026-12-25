@@ -1037,6 +1037,77 @@
             }
         }
 
+        /* =================================
+           COLOR THEME — remove this block to restore the previous palette
+        ================================= */
+
+        :root {
+            --background: #f5f1e8;
+            --surface: #fff7ec;
+            --text: #273544;
+            --muted: #526371;
+            --blue: #c2def0;
+            --green: #c5e3d1;
+            --yellow: #f6dda0;
+            --border: #d8d2c6;
+            --accent: #286b78;
+        }
+
+        body {
+            background: linear-gradient(145deg, #f7e4d0 0%, #eee8f5 40%, #dcece7 100%);
+            background-attachment: fixed;
+        }
+
+        header {
+            background: rgba(247, 237, 221, 0.94);
+        }
+
+        .brand span, .hero h1 .italic, .philosophy h2 span {
+            color: #326f7b;
+        }
+
+        .button-dark {
+            background: #285d69;
+        }
+
+        .button-dark:hover {
+            background: #347986;
+        }
+
+        #about { background: #f3dfcb; }
+        #education { background: #e5def0; }
+        #achievements { background: #f4e4bd; }
+        #explorations { background: #dcebe2; }
+        #projects { background: #dce6f1; }
+        #photography { background: #f0ded7; }
+
+        .education-card {
+            background: #faf0e6;
+        }
+
+        .quote {
+            background: #d7e9e5;
+            border-left-color: #55928e;
+        }
+
+        .exploration-card.blue { background: #c4ddeb; }
+        .exploration-card.green { background: #c6dfc4; }
+        .exploration-card.yellow { background: #f3d89c; }
+        .exploration-card.white { background: #e5d7ee; }
+
+        .project {
+            background: #f6dfc8;
+            border-color: #d1b9a4;
+        }
+
+        .project:nth-child(2) { background: #cbe4da; }
+        .project:nth-child(3) { background: #ded3ee; }
+        .project:nth-child(4) { background: #c7deef; }
+
+        .photography-intro { background: #f3d79b; }
+        .gallery-frame { background: #ded1c5; }
+        .gallery-photo { background: #f8ecdf; }
+        .philosophy { background: #cfe5df; }
     </style>
 </head>
 
