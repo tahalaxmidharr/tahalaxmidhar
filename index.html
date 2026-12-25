@@ -639,23 +639,32 @@
         }
 
         .project-list {
-            border-top: 1px solid var(--border);
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
         }
 
         .project {
-            display: grid;
-            grid-template-columns: 65px 1fr 150px 30px;
-            align-items: center;
-            gap: 20px;
-            padding: 30px 10px;
-            border-bottom: 1px solid var(--border);
-            transition: background 0.3s, padding 0.3s;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 18px;
+            min-height: 210px;
+            padding: 24px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            transition: opacity 0.8s ease, transform 0.8s ease, box-shadow 0.3s ease, translate 0.3s ease;
         }
 
         .project:hover {
-            background: rgba(200, 226, 240, 0.2);
-            padding-left: 20px;
-            padding-right: 20px;
+            translate: 0 -4px;
+            box-shadow: 0 12px 28px rgba(30, 36, 43, 0.07);
+        }
+
+        .project:focus-visible {
+            outline: 2px solid #779caf;
+            outline-offset: 3px;
         }
 
         .project-number {
@@ -680,15 +689,31 @@
             font-family: var(--mono);
             font-size: 0.65rem;
             color: var(--muted);
+            margin-top: auto;
         }
 
         .project-arrow {
+            position: absolute;
+            top: 20px;
+            right: 24px;
             font-size: 1.3rem;
             transition: transform 0.3s;
         }
 
         .project:hover .project-arrow {
             transform: translate(4px, -4px);
+        }
+
+        @media (max-width: 600px) {
+            .project-list {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+
+            .project {
+                min-height: 180px;
+                padding: 20px;
+            }
         }
 
 
@@ -941,15 +966,6 @@
 
             .exploration-card h3 {
                 font-size: 1.4rem;
-            }
-
-            .project {
-                grid-template-columns: 35px 1fr 25px;
-                gap: 12px;
-            }
-
-            .project-type {
-                display: none;
             }
 
             .project h3 {
