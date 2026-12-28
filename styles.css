@@ -211,96 +211,90 @@ header {
     align-items: flex-start;
     gap: 9px;
     min-width: 0;
-    min-height: 238px;
+    min-height: 220px;
     padding: 20px 16px;
-    color: #fff;
-    background: linear-gradient(145deg, #175b91 0%, #0879c9 58%, #145483 100%);
-    border: 1px solid #66c8ed;
-    box-shadow: inset 0 2px 0 rgba(188, 236, 255, .65),
-                inset 2px 0 0 rgba(140, 232, 255, .25),
-                0 3px 8px rgba(19, 70, 105, .12);
+    color: #253b48;
+    background: linear-gradient(145deg, #e4f3fc 0%, #c8e2f0 55%, #b5d8eb 100%);
+    border: 1px solid #a5c8da;
+    border-radius: 8px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .8),
+                0 3px 9px rgba(53, 91, 112, .10);
     transition: transform .2s ease, box-shadow .2s ease;
-}
-.achievement-card::before {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    top: 0;
-    right: 0;
-    width: 74px;
-    height: 65px;
-    background: linear-gradient(135deg, rgba(255, 255, 255, .28), rgba(140, 232, 255, .08));
-    clip-path: polygon(0 0, 100% 0, 100% 100%, 75% 100%, 75% 75%, 50% 75%, 50% 50%, 25% 50%, 25% 25%, 0 25%);
-    pointer-events: none;
 }
 .achievement-card:hover, .achievement-card:focus-within {
     transform: translateY(-3px);
-    box-shadow: inset 0 2px 0 rgba(188, 236, 255, .7),
-                0 8px 20px rgba(19, 91, 145, .23);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .9),
+                0 8px 18px rgba(53, 91, 112, .18);
 }
 .achievement-card .achievement-result {
     font: 500 .7rem/1.4 var(--mono);
-    letter-spacing: .07em;
+    letter-spacing: .06em;
     text-transform: uppercase;
-    color: #d1f3ff;
+    color: #405966;
+    overflow-wrap: anywhere;
 }
 .achievement-card h3 {
-    font-size: clamp(1.2rem, 1.7vw, 1.6rem);
+    font-size: clamp(1.15rem, 1.7vw, 1.6rem);
     line-height: 1.2;
     overflow-wrap: anywhere;
 }
 .achievement-meta, .achievement-organiser {
     font: 400 .75rem/1.5 var(--mono);
-    color: #e0f4ff;
+    color: #405966;
     overflow-wrap: anywhere;
 }
 .achievement-details { font-size: .88rem; line-height: 1.5; }
-.achievement-details summary { cursor: pointer; color: #e0f4ff; }
+.achievement-details summary { cursor: pointer; color: #405966; }
 .achievement-details p { margin-top: 8px; }
 .achievement-document {
     margin-top: auto;
     padding-top: 10px;
     font-size: .85rem;
     font-weight: 600;
+    color: #294d62;
     text-decoration: underline;
     text-underline-offset: 3px;
 }
-.achievement-document[href]:hover { color: #bcecff; }
-.achievement-document[aria-disabled="true"] { color: #d1f3ff; text-decoration: none; font-weight: 400; }
-.achievement-card :focus-visible { outline-color: #fff; }
-
-/* Add this class to any card to give it an enchanted finish. */
-.achievement-card--enchanted {
-    background: linear-gradient(145deg, #155b95, #096fac 48%, #17518b);
-    border-color: #8ce8ff;
-    box-shadow: inset 0 2px 0 #bcecff, 0 0 15px rgba(36, 127, 192, .3);
+.achievement-document[href]:hover { color: #163b50; text-decoration-thickness: 2px; }
+.achievement-document[aria-disabled="true"] {
+    color: #506b7a;
+    text-decoration: none;
+    font-weight: 400;
 }
-.achievement-card--enchanted::after {
+.achievement-card :focus-visible { outline-color: #294d62; }
+
+/* Add achievement-card--featured to a card for a subtle blue glow. */
+.achievement-card--featured {
+    background: linear-gradient(135deg, #e4f3fc, #b5d8eb 60%, #a9dff2);
+    border-color: #88bcd5;
+    box-shadow: inset 0 1px 0 #fff, 0 0 18px rgba(92, 174, 217, .28);
+}
+.achievement-card--featured::after {
     content: "";
     position: absolute;
     z-index: -1;
     inset: -25% auto -25% 0;
     width: 38%;
-    background: linear-gradient(90deg, transparent, rgba(140, 232, 255, .2), rgba(211, 183, 255, .14), transparent);
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .45), transparent);
     transform: translateX(-180%) skewX(-18deg);
-    animation: achievement-shimmer 8s ease-in-out infinite;
+    animation: achievement-shimmer 9s ease-in-out infinite;
     pointer-events: none;
 }
 @keyframes achievement-shimmer {
-    0%, 25% { transform: translateX(-180%) skewX(-18deg); }
-    65%, 100% { transform: translateX(400%) skewX(-18deg); }
+    0%, 30% { transform: translateX(-180%) skewX(-18deg); }
+    70%, 100% { transform: translateX(400%) skewX(-18deg); }
 }
 @media (max-width: 1000px) {
     .achievement-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 600px) {
     .achievement-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-    .achievement-card { padding: 15px 12px; min-height: 205px; }
+    .achievement-card { padding: 15px 12px; min-height: 190px; }
     .achievement-card h3 { font-size: 1.15rem; }
 }
 @media (prefers-reduced-motion: reduce) {
-    .achievement-card--enchanted::after { animation: none; }
-    .achievement-card:hover, .achievement-card:focus-within { transform: none; }
+    .achievement-card, .achievement-card:hover, .achievement-card:focus-within { transition: none; transform: none; }
+    .achievement-card--featured::after { animation: none; }
 }
 
 /* Fields and projects */
