@@ -208,6 +208,7 @@ header {
     align-items: flex-start;
     gap: clamp(6px, 1vw, 12px);
     min-width: 0;
+    min-height: min-content;
     aspect-ratio: 1;
     padding: clamp(10px, 2.2vw, 28px);
     color: #253b48;
@@ -234,6 +235,12 @@ header {
 .achievement-meta, .achievement-organiser {
     font: 400 clamp(.6rem, 1vw, .75rem)/1.5 var(--mono);
     color: #405966;
+}
+.achievement-description {
+    font-family: var(--sans);
+    font-size: clamp(.75rem, 1.2vw, .9rem);
+    line-height: 1.5;
+    color: #253b48;
 }
 .achievement-document {
     margin-top: auto;
