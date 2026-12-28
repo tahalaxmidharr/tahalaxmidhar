@@ -15,1020 +15,8 @@
 
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <style>
-
-        /* =================================
-           01. GLOBAL SETTINGS
-        ================================= */
-
-        
-                
-/* PHOTOGRAPHY SECTION */
-
-.photography-heading {
-    align-items: end;
-    gap: 30px;
-}
-
-.photography-intro {
-    max-width: 270px;
-    padding: 18px 22px;
-    background: #f5e9a9;
-}
-
-.photography-intro .mono {
-    font-size: 10px;
-    color: var(--muted);
-}
-
-.photography-intro p {
-    font-size: 13px;
-    line-height: 1.8;
-    margin-top: 10px;
-    color: var(--text);
-}
-
-
-/* OUTER GALLERY FRAME */
-
-.gallery-frame {
-    margin-top: 35px;
-    padding: 12px;
-    background: #e9e6df;
-    border: 1px solid var(--border);
-}
-
-
-/* COLLAGE GRID */
-
-.photography-gallery {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    grid-template-rows: repeat(3, 180px);
-    gap: 10px;
-}
-
-
-/* INDIVIDUAL PHOTO FRAMES */
-
-.gallery-photo {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-    background: #faf9f6;
-    padding: 6px;
-    min-width: 0;
-    min-height: 0;
-    text-decoration: none;
-}
-
-.gallery-photo img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    transition: transform 0.4s ease;
-}
-
-.gallery-photo:hover img {
-    transform: scale(1.035);
-}
-
-
-/* COLLAGE ARRANGEMENT */
-
-.photo-1 {
-    grid-column: span 2;
-    grid-row: span 2;
-}
-
-.photo-2 {
-    grid-column: span 1;
-}
-
-.photo-3 {
-    grid-column: span 1;
-}
-
-.photo-4 {
-    grid-column: span 2;
-}
-
-.photo-5 {
-    grid-column: span 1;
-}
-
-.photo-6 {
-    grid-column: span 1;
-}
-
-.photo-7 {
-    grid-column: span 1;
-}
-
-.photo-8 {
-    grid-column: span 1;
-}
-
-
-/* GALLERY FOOTER */
-
-.gallery-caption {
-    margin-top: 14px;
-    color: var(--muted);
-    font-size: 10px;
-}
-
-
-/* TABLET */
-
-@media (max-width: 800px) {
-
-    .photography-gallery {
-        grid-template-rows: repeat(3, 145px);
-    }
-
-}
-
-
-/* MOBILE */
-
-@media (max-width: 600px) {
-
-    .photography-heading {
-        flex-direction: column;
-        align-items: stretch;
-    }
-
-    .photography-intro {
-        max-width: 100%;
-    }
-
-    .photography-gallery {
-        grid-template-columns: repeat(2, 1fr);
-        grid-template-rows: repeat(4, 145px);
-        gap: 8px;
-    }
-
-    .photo-1 {
-        grid-column: span 2;
-        grid-row: span 1;
-    }
-
-    .photo-4 {
-        grid-column: span 2;
-    }
-
-    .gallery-frame {
-        padding: 8px;
-    }
-
-}
-
-
-
-            .milestone-documents {
-                margin-top: 25px;
-            }
-
-            .milestone-documents > .mono {
-                color: var(--muted);
-                font-size: 11px;
-            }
-
-            .document-links {
-                display: flex;
-                flex-wrap: wrap;
-                gap: 18px;
-                margin-top: 12px;
-            }
-
-            .document-links a {
-                color: var(--text);
-                font-size: 13px;
-                text-decoration: none;
-                border-bottom: 1px solid var(--border);
-                padding-bottom: 4px;
-                transition: color 0.2s;
-            }
-
-            .document-links a:hover {
-                color: var(--accent);
-            }
-
-
-                .education-card {
-            display: grid;
-            grid-template-columns: 0.7fr 1.3fr;
-            gap: 40px;
-            padding: 40px;
-            background: var(--white);
-            border: 1px solid var(--border);
-        }
-
-        .education-year {
-            color: var(--muted);
-        }
-
-        .education-details h3 {
-            font-family: var(--serif);
-            font-size: 28px;
-            margin-bottom: 10px;
-        }
-
-        .education-institution {
-            font-weight: 600;
-            margin-bottom: 15px;
-        }
-
-        .education-details p {
-            color: var(--muted);
-            line-height: 1.8;
-        }
-
-        .education-details .mono {
-            display: inline-block;
-            margin-top: 18px;
-        }
-
-        @media (max-width: 700px) {
-            .education-card {
-                grid-template-columns: 1fr;
-                gap: 20px;
-            }
-        }
-
-        :root {
-            --background: #faf9f6;
-            --surface: #ffffff;
-            --text: #252a2d;
-            --muted: #777d80;
-
-            --blue: #c8e2f0;
-            --green: #d2e5c9;
-            --yellow: #f5e9a7;
-
-            --border: #e8e6df;
-
-            --serif: 'Playfair Display', serif;
-            --sans: 'DM Sans', sans-serif;
-            --mono: 'DM Mono', monospace;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-            scroll-padding-top: 90px;
-        }
-
-        body {
-            background: var(--background);
-            color: var(--text);
-            font-family: var(--sans);
-            line-height: 1.7;
-            overflow-x: hidden;
-        }
-
-        a {
-            color: inherit;
-            text-decoration: none;
-        }
-
-        img {
-            max-width: 100%;
-            display: block;
-        }
-
-        .container {
-            max-width: 1120px;
-            width: 90%;
-            margin: auto;
-        }
-
-        .mono {
-            font-family: var(--mono);
-            font-size: 0.7rem;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            color: var(--muted);
-        }
-
-        .section {
-            padding: 110px 0;
-            border-top: 1px solid var(--border);
-        }
-
-        .section-heading {
-            display: flex;
-            justify-content: space-between;
-            align-items: end;
-            margin-bottom: 45px;
-            gap: 20px;
-        }
-
-        .section-heading h2 {
-            font-family: var(--serif);
-            font-size: clamp(2.2rem, 5vw, 3.5rem);
-            font-weight: 400;
-            letter-spacing: -0.04em;
-            line-height: 1.2;
-        }
-
-
-        /* =================================
-           02. NAVIGATION
-        ================================= */
-
-        header {
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            background: rgba(250, 249, 246, 0.92);
-            backdrop-filter: blur(15px);
-            border-bottom: 1px solid var(--border);
-        }
-
-        .nav {
-            max-width: 1120px;
-            width: 90%;
-            margin: auto;
-            height: 76px;
-
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .brand {
-            font-family: var(--serif);
-            font-size: 1.55rem;
-            font-weight: 600;
-            letter-spacing: -0.04em;
-        }
-
-        .brand span {
-            color: #83a8bb;
-        }
-
-        .nav-links {
-            display: flex;
-            list-style: none;
-            gap: 32px;
-        }
-
-        .nav-links a {
-            font-size: 0.85rem;
-            color: var(--muted);
-            transition: color 0.3s;
-        }
-
-        .nav-links a:hover {
-            color: var(--text);
-        }
-
-        .nav-status {
-            font-family: var(--mono);
-            font-size: 0.65rem;
-            color: var(--muted);
-        }
-
-
-        /* =================================
-           03. HERO SECTION
-        ================================= */
-
-        .hero {
-            min-height: 690px;
-            padding: 100px 0 90px;
-
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-        }
-
-        .hero-top {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 55px;
-        }
-
-        .hero-logo {
-            width: 76px;
-            height: 76px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 1px solid var(--border);
-        }
-
-        .hero-intro {
-            max-width: 850px;
-        }
-
-        .hero h1 {
-            font-family: var(--serif);
-            font-size: clamp(3.5rem, 9vw, 7.3rem);
-            line-height: 1.05;
-            font-weight: 400;
-            letter-spacing: -0.065em;
-        }
-
-        .hero h1 .italic {
-            font-style: italic;
-            color: #779caf;
-        }
-
-        .hero-bottom {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            align-items: end;
-            gap: 30px;
-            margin-top: 45px;
-        }
-
-        .hero-description {
-            max-width: 430px;
-            color: var(--muted);
-            font-size: 1rem;
-        }
-
-        .hero-description strong {
-            color: var(--text);
-            font-weight: 600;
-        }
-
-        .hero-actions {
-            display: flex;
-            justify-content: flex-end;
-            gap: 12px;
-            flex-wrap: wrap;
-        }
-
-        .button {
-            display: inline-block;
-            padding: 12px 21px;
-            border-radius: 4px;
-            font-size: 0.82rem;
-            font-weight: 600;
-            transition: 0.3s;
-        }
-
-        .button-dark {
-            background: var(--text);
-            color: white;
-        }
-
-        .button-dark:hover {
-            background: #506b7a;
-            transform: translateY(-3px);
-        }
-
-        .button-light {
-            border: 1px solid var(--border);
-        }
-
-        .button-light:hover {
-            background: var(--blue);
-            border-color: var(--blue);
-        }
-
-        .hero-note {
-            display: flex;
-            justify-content: space-between;
-            margin-top: 90px;
-            padding-top: 15px;
-            border-top: 1px solid var(--border);
-        }
-
-
-        /* =================================
-           04. ABOUT SECTION
-        ================================= */
-
-        .about-grid {
-            display: grid;
-            grid-template-columns: 0.8fr 1.2fr;
-            gap: 100px;
-        }
-
-        .about-label {
-            padding-top: 10px;
-        }
-
-        .about-label .number {
-            font-family: var(--serif);
-            font-size: 5rem;
-            color: #b5cdd8;
-            line-height: 1;
-        }
-
-        .about-content h3 {
-            font-family: var(--serif);
-            font-size: clamp(1.8rem, 4vw, 2.8rem);
-            font-weight: 400;
-            line-height: 1.35;
-            margin-bottom: 25px;
-        }
-
-        .about-content p {
-            color: var(--muted);
-            font-size: 0.95rem;
-            margin-bottom: 18px;
-        }
-
-        .about-content .highlight {
-            color: var(--text);
-            font-weight: 600;
-        }
-
-        .quote {
-            margin-top: 35px;
-            padding: 25px;
-            background: #eef3f3;
-            border-left: 3px solid #a9c8d7;
-        }
-
-        .quote p {
-            font-family: var(--serif);
-            font-size: 1.35rem;
-            font-style: italic;
-            color: var(--text);
-            margin: 0;
-        }
-
-
-        /* =================================
-           05. EXPLORATIONS
-        ================================= */
-
-        .exploration-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 18px;
-        }
-
-        .exploration-card {
-            min-height: 245px;
-            padding: 30px;
-            border: 1px solid var(--border);
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            transition: transform 0.35s, box-shadow 0.35s;
-        }
-
-        .exploration-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 15px 35px rgba(30, 36, 43, 0.06);
-        }
-
-        .exploration-card.blue {
-            background: #e8f1f5;
-        }
-
-        .exploration-card.green {
-            background: #edf2e8;
-        }
-
-        .exploration-card.yellow {
-            background: #f8f2da;
-        }
-
-        .exploration-card.white {
-            background: #fff;
-        }
-
-        .exploration-icon {
-            font-size: 1.8rem;
-        }
-
-        .exploration-card h3 {
-            font-family: var(--serif);
-            font-size: 1.8rem;
-            font-weight: 500;
-            margin-bottom: 7px;
-        }
-
-        .exploration-card p {
-            font-size: 0.85rem;
-            color: var(--muted);
-            max-width: 390px;
-        }
-
-        .card-number {
-            font-family: var(--mono);
-            font-size: 0.7rem;
-            color: var(--muted);
-        }
-
-
-        /* =================================
-           06. PROJECTS
-        ================================= */
-
-        .projects-intro {
-            color: var(--muted);
-            max-width: 480px;
-            font-size: 0.92rem;
-        }
-
-        .project-list {
-            border-top: 1px solid var(--border);
-        }
-
-        .project {
-            display: grid;
-            grid-template-columns: 65px 1fr 150px 30px;
-            align-items: center;
-            gap: 20px;
-            padding: 30px 10px;
-            border-bottom: 1px solid var(--border);
-            transition: background 0.3s, padding 0.3s;
-        }
-
-        .project:hover {
-            background: rgba(200, 226, 240, 0.2);
-            padding-left: 20px;
-            padding-right: 20px;
-        }
-
-        .project-number {
-            font-family: var(--mono);
-            color: var(--muted);
-            font-size: 0.75rem;
-        }
-
-        .project h3 {
-            font-family: var(--serif);
-            font-size: 1.6rem;
-            font-weight: 500;
-        }
-
-        .project p {
-            color: var(--muted);
-            font-size: 0.8rem;
-            margin-top: 4px;
-        }
-
-        .project-type {
-            font-family: var(--mono);
-            font-size: 0.65rem;
-            color: var(--muted);
-        }
-
-        .project-arrow {
-            font-size: 1.3rem;
-            transition: transform 0.3s;
-        }
-
-        .project:hover .project-arrow {
-            transform: translate(4px, -4px);
-        }
-
-        /* =================================
-           07. CREATIVE JOURNAL
-        ================================= */
-
-        .journal-grid {
-            display: grid;
-            grid-template-columns: 1.3fr 0.7fr;
-            gap: 25px;
-        }
-
-        .journal-image {
-            height: 380px;
-            background: linear-gradient(135deg, #d5e5e9, #b4c8bb);
-            overflow: hidden;
-        }
-
-        .journal-image img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.6s;
-        }
-
-        .journal-image:hover img {
-            transform: scale(1.04);
-        }
-
-        .journal-placeholder {
-            height: 100%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-family: var(--serif);
-            font-size: 2rem;
-            color: #526a70;
-        }
-
-        .journal-caption {
-            padding-top: 15px;
-        }
-
-        .journal-caption h3 {
-            font-family: var(--serif);
-            font-size: 1.5rem;
-            font-weight: 500;
-        }
-
-        .journal-caption p {
-            font-size: 0.85rem;
-            color: var(--muted);
-        }
-
-        .journal-side {
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            padding: 35px;
-            background: var(--yellow);
-        }
-
-        .journal-side h3 {
-            font-family: var(--serif);
-            font-size: 2.1rem;
-            line-height: 1.25;
-            font-weight: 400;
-            margin-bottom: 15px;
-        }
-
-        .journal-side p {
-            font-size: 0.88rem;
-            color: #6d6544;
-        }
-
-
-        /* =================================
-           08. PHILOSOPHY
-        ================================= */
-
-        .philosophy {
-            background: #eaf1f1;
-            padding: 90px 0;
-        }
-
-        .philosophy-content {
-            max-width: 800px;
-            margin: auto;
-            text-align: center;
-        }
-
-        .philosophy h2 {
-            font-family: var(--serif);
-            font-size: clamp(2.2rem, 6vw, 4.5rem);
-            font-weight: 400;
-            line-height: 1.25;
-            margin: 25px 0;
-        }
-
-        .philosophy h2 span {
-            font-style: italic;
-            color: #789bab;
-        }
-
-        .philosophy p {
-            color: var(--muted);
-            max-width: 550px;
-            margin: auto;
-            font-size: 0.9rem;
-        }
-
-
-        /* =================================
-           09. CONTACT & FOOTER
-        ================================= */
-
-        .contact {
-            padding: 110px 0;
-            text-align: center;
-        }
-
-        .contact h2 {
-            font-family: var(--serif);
-            font-size: clamp(2.8rem, 7vw, 5rem);
-            font-weight: 400;
-            margin: 20px 0;
-        }
-
-        .contact p {
-            max-width: 450px;
-            color: var(--muted);
-            margin: 0 auto 30px;
-        }
-
-        footer {
-            border-top: 1px solid var(--border);
-            padding: 25px 0;
-        }
-
-        .footer-content {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 15px;
-        }
-
-        footer p {
-            font-family: var(--mono);
-            font-size: 0.65rem;
-            color: var(--muted);
-        }
-
-
-        /* =================================
-           10. ANIMATIONS
-        ================================= */
-
-        .reveal {
-            opacity: 0;
-            transform: translateY(25px);
-            transition: opacity 0.8s ease, transform 0.8s ease;
-        }
-
-        .reveal.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-
-        /* =================================
-           11. RESPONSIVE DESIGN
-        ================================= */
-
-        @media (max-width: 768px) {
-
-            .container {
-                width: 88%;
-            }
-
-            .nav {
-                width: 88%;
-                height: 68px;
-            }
-
-            .nav-status {
-                display: none;
-            }
-
-            .nav-links {
-                gap: 15px;
-            }
-
-            .nav-links a {
-                font-size: 0.72rem;
-            }
-
-            .brand {
-                font-size: 1.3rem;
-            }
-
-            .hero {
-                min-height: auto;
-                padding: 85px 0 65px;
-            }
-
-            .hero-top {
-                margin-bottom: 40px;
-            }
-
-            .hero-logo {
-                width: 65px;
-                height: 65px;
-            }
-
-            .hero-bottom {
-                grid-template-columns: 1fr;
-                gap: 25px;
-            }
-
-            .hero-actions {
-                justify-content: flex-start;
-            }
-
-            .hero-note {
-                margin-top: 55px;
-            }
-
-            .section {
-                padding: 75px 0;
-            }
-
-            .about-grid {
-                grid-template-columns: 1fr;
-                gap: 25px;
-            }
-
-            .about-label .number {
-                font-size: 3.5rem;
-            }
-
-            .exploration-grid {
-                gap: 12px;
-            }
-
-            .exploration-card {
-                min-height: 220px;
-                padding: 20px;
-            }
-
-            .exploration-card h3 {
-                font-size: 1.4rem;
-            }
-
-            .project {
-                grid-template-columns: 35px 1fr 25px;
-                gap: 12px;
-            }
-
-            .project-type {
-                display: none;
-            }
-
-            .project h3 {
-                font-size: 1.25rem;
-            }
-
-            .journal-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .journal-image {
-                height: 280px;
-            }
-
-            .journal-side {
-                padding: 30px;
-            }
-        }
-
-
-        @media (max-width: 480px) {
-
-            .nav-links {
-                gap: 10px;
-            }
-
-            .nav-links a {
-                font-size: 0.65rem;
-            }
-
-            .brand {
-                font-size: 1.15rem;
-            }
-
-            .hero h1 {
-                font-size: 3.4rem;
-            }
-
-            .hero-note {
-                font-size: 0.58rem;
-            }
-
-            .section-heading {
-                align-items: flex-start;
-                flex-direction: column;
-            }
-
-            .exploration-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .exploration-card {
-                min-height: 185px;
-            }
-
-            .footer-content {
-                flex-direction: column;
-                text-align: center;
-            }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            html {
-                scroll-behavior: auto;
-            }
-
-            *, *::before, *::after {
-                animation-duration: 0.01ms !important;
-                transition-duration: 0.01ms !important;
-            }
-
-            .reveal {
-                opacity: 1;
-                transform: none;
-            }
-        }
-
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
-
 
 <body>
 
@@ -1043,14 +31,17 @@
                 TL<span>.</span>
             </a>
 
-            <ul class="nav-links">
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation-links">Menu</button>
+
+            <ul class="nav-links" id="navigation-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#education">Education</a></li>
                 <li><a href="#achievements">Achievements</a></li>
                 <li><a href="#explorations">Explore</a></li>
                 <li><a href="#projects">Projects</a></li>
-                <li><a href="#creative">Creative</a></li>
-                
+                <li><a href="#photography">Photography</a></li>
+                <li><a href="#contact">Contact</a></li>
+
             </ul>
 
             <span class="nav-status">
@@ -1059,7 +50,6 @@
 
         </nav>
     </header>
-
 
     <main>
 
@@ -1083,7 +73,6 @@
 
             </div>
 
-
             <div class="hero-intro">
 
                 <span class="mono">
@@ -1092,11 +81,10 @@
 
                 <h1>
                     Hi!<br>
-                    I am<span class="italic">Taha Laxmidhar.</span>
+                    I am <span class="italic">Taha Laxmidhar.</span>
                 </h1>
 
             </div>
-
 
             <div class="hero-bottom">
 
@@ -1110,7 +98,6 @@
                     imagination into something tangible.
 
                 </p>
-
 
                 <div class="hero-actions">
 
@@ -1126,12 +113,7 @@
 
             </div>
 
-
-
-
         </section>
-
-
 
         <!-- =================================
              ABOUT
@@ -1152,7 +134,6 @@
 
                 </div>
 
-
                 <div class="about-grid reveal">
 
                     <div class="about-label">
@@ -1161,7 +142,6 @@
 
                     </div>
 
-
                     <div class="about-content">
 
                         <h3>
@@ -1169,7 +149,6 @@
                             minds and the possibilities
                             of human imagination.
                         </h3>
-
 
                         <p>
 
@@ -1192,7 +171,6 @@
 
                         </p>
 
-
                         <p>
 
                             Beyond technology, I find myself
@@ -1203,11 +181,6 @@
 
                         </p>
 
-
-                        
-
-
-
                     </div>
 
                 </div>
@@ -1216,8 +189,6 @@
 
         </section>
 
-
-  
         <section class="section" id="education">
 
             <div class="container">
@@ -1286,11 +257,6 @@
 
         </section>
 
-
-
-
-        
-        
         <!-- MILESTONES & EXPERIENCES SECTION -->
         <section class="section" id="achievements">
 
@@ -1302,7 +268,6 @@
                         <h2>Every experience counts.</h2>
                     </div>
                 </div>
-
 
                 <!-- ICSE BOARD RESULT -->
                 <div class="education-card reveal">
@@ -1348,7 +313,6 @@
 
                 </div>
 
-
                 <!-- COMPETITIONS & PARTICIPATION -->
                 <div class="education-card reveal">
 
@@ -1374,8 +338,6 @@
 
                         <span class="mono">PARTICIPATION / EXPERIENCE</span>
 
-    
-
                     </div>
 
                 </div>
@@ -1384,14 +346,10 @@
 
         </section>
 
-
-
-
         <!-- =================================
              EXPLORATIONS
         ================================== -->
 
-        
         <section class="section" id="explorations">
 
             <div class="container">
@@ -1482,9 +440,6 @@
 
         </section>
 
-
-
-
         <!-- =================================
              PROJECTS
         ================================== -->
@@ -1506,7 +461,6 @@
                     </p>
 
                 </div>
-
 
                 <div class="project-list">
 
@@ -1532,7 +486,6 @@
 
                     </a>
 
-
                     <a href="https://github.com/tahalaxmidharr/Autonomous-Shopping-Cart-WRO-Project" class="project reveal" target="_blank"
                     rel="noopener noreferrer">
 
@@ -1556,8 +509,6 @@
 
                     </a>
 
-
-
                     <a href="https://github.com/tahalaxmidharr/Ultrasonic-Radar-System" class="project reveal"  target="_blank"
                     rel="noopener noreferrer">
 
@@ -1579,8 +530,6 @@
                         <span class="project-arrow">↗</span>
 
                     </a>
-
-
 
                     <a href="https://github.com/tahalaxmidharr/iupac-nomenclature-webapp-for-organic-compounds" class="project reveal"  target="_blank"
                     rel="noopener noreferrer" >
@@ -1605,8 +554,6 @@
 
                     </a>
 
-
-
                     <a href="https://github.com/tahalaxmidharr/Quadratic-Equation-Solver" class="project reveal" target="_blank"
                     rel="noopener noreferrer">
 
@@ -1629,20 +576,15 @@
 
                     </a>
 
-
                 </div>
 
             </div>
 
         </section>
 
-
-
         <!-- =================================
              CREATIVE SPACE
         ================================== -->
-
-        
 
 <!-- PHOTOGRAPHY SECTION -->
 <section class="section" id="photography">
@@ -1667,36 +609,17 @@
 
         </div>
 
-
         <!-- PHOTOGRAPHY COLLAGE -->
         <div class="gallery-frame reveal">
 
-            <div class="photography-gallery">
-
+            <div class="photography-gallery" id="creative">
+                <div class="gallery-column">
                 <a href="images/photo1.jpg"
                    target="_blank"
                    rel="noopener noreferrer"
                    class="gallery-photo photo-1">
                     <img src="images/photo1.jpg"
-                         alt="Photograph 1"
-                         loading="lazy">
-                </a>
-
-                <a href="images/photo2.jpg"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="gallery-photo photo-2">
-                    <img src="images/photo2.jpg"
-                         alt="Photograph 2"
-                         loading="lazy">
-                </a>
-
-                <a href="images/photo3.jpg"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="gallery-photo photo-3">
-                    <img src="images/photo3.jpg"
-                         alt="Photograph 3"
+                         alt="Sunlight over railway tracks beside a wooded hillside"
                          loading="lazy">
                 </a>
 
@@ -1705,7 +628,27 @@
                    rel="noopener noreferrer"
                    class="gallery-photo photo-4">
                     <img src="images/photo4.jpg"
-                         alt="Photograph 4"
+                         alt="A tree-lined paved walkway"
+                         loading="lazy">
+                </a>
+
+                <a href="images/photo8.jpeg"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="gallery-photo photo-8">
+                    <img src="images/photo8.jpeg"
+                         alt="People walking through a stone archway"
+                         loading="lazy">
+                </a>
+                </div>
+
+                <div class="gallery-column">
+                <a href="images/photo2.jpg"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="gallery-photo photo-2">
+                    <img src="images/photo2.jpg"
+                         alt="Palm trees along the water beneath a cloudy sky"
                          loading="lazy">
                 </a>
 
@@ -1714,7 +657,7 @@
                    rel="noopener noreferrer"
                    class="gallery-photo photo-5">
                     <img src="images/photo5.jpg"
-                         alt="Photograph 5"
+                         alt="People browsing a brightly lit market stall"
                          loading="lazy">
                 </a>
 
@@ -1723,7 +666,18 @@
                    rel="noopener noreferrer"
                    class="gallery-photo photo-6">
                     <img src="images/photo6.jpg"
-                         alt="Photograph 6"
+                         alt="A bird silhouetted against pastel clouds"
+                         loading="lazy">
+                </a>
+                </div>
+
+                <div class="gallery-column">
+                <a href="images/photo3.jpg"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="gallery-photo photo-3">
+                    <img src="images/photo3.jpg"
+                         alt="A colorful market lane under a patterned canopy"
                          loading="lazy">
                 </a>
 
@@ -1732,22 +686,14 @@
                    rel="noopener noreferrer"
                    class="gallery-photo photo-7">
                     <img src="images/photo7.jpg"
-                         alt="Photograph 7"
+                         alt="A silhouetted animal on a wall beneath overhead wires"
                          loading="lazy">
                 </a>
-
-                <a href="images/photo8.jpg"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="gallery-photo photo-8">
-                    <img src="images/photo8.jpg"
-                         alt="Photograph 8"
-                         loading="lazy">
-                </a>
-
+                </div>
             </div>
 
         </div>
+
 
         <p class="gallery-caption mono">
             A COLLECTION OF MOMENTS · PHOTOGRAPHY
@@ -1756,11 +702,6 @@
     </div>
 
 </section>
-
-
-
-
-
 
         <!-- =================================
              CONTACT
@@ -1782,7 +723,6 @@
 
             </p>
 
-
             <!-- Replace with your actual email address -->
 
             <a href="mailto:tahalaxmidharr@gmail.com"
@@ -1795,8 +735,6 @@
         </section>
 
     </main>
-
-
 
     <!-- =================================
          FOOTER
@@ -1822,45 +760,11 @@
 
     </footer>
 
-
-
     <!-- =================================
          JAVASCRIPT
     ================================== -->
 
-    <script>
-
-        // Scroll reveal animation
-
-        const revealElements = document.querySelectorAll(".reveal");
-
-        const observer = new IntersectionObserver(
-            (entries) => {
-
-                entries.forEach((entry) => {
-
-                    if (entry.isIntersecting) {
-
-                        entry.target.classList.add("visible");
-
-                        observer.unobserve(entry.target);
-
-                    }
-
-                });
-
-            },
-            {
-                threshold: 0.12
-            }
-        );
-
-
-        revealElements.forEach((element) => {
-            observer.observe(element);
-        });
-
-    </script>
+    <script src="script.js" defer></script>
 
 </body>
 </html>
