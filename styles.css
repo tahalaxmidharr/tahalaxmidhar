@@ -238,7 +238,7 @@ header {
 #photography > .container { width: min(1480px, calc(100% - 2 * clamp(16px, 3vw, 48px))); }
 .photography-intro { max-width: 280px; padding-left: 18px; border-left: 3px solid var(--yellow); }
 .photography-intro p { color: var(--muted); font-size: .94rem; margin-top: 6px; }
-.gallery-frame { padding: clamp(8px, 1.2vw, 18px); background: #eeece5; border: 1px solid var(--line); }
+.gallery-frame { max-width: 1000px; margin-inline: auto; padding: clamp(8px, 1.2vw, 18px); background: #eeece5; border: 1px solid var(--line); }
 .photography-gallery {
     --gallery-gap: clamp(8px, 1vw, 16px);
     columns: 3;
@@ -253,6 +253,31 @@ header {
 }
 .gallery-photo img { width: 100%; height: auto; object-fit: contain; transition: transform .35s ease; }
 .gallery-photo:hover img { transform: scale(1.015); }
+.photography-gallery.is-slider { columns: auto; }
+.is-slider .gallery-photo { margin: 0; background: #e4e1d9; }
+.is-slider .gallery-photo[hidden], .gallery-controls[hidden] { display: none; }
+.is-slider .gallery-photo img {
+    width: 100%;
+    height: clamp(220px, 52vh, 560px);
+    object-fit: contain;
+}
+.gallery-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 12px;
+}
+.gallery-controls button {
+    min-height: 44px;
+    padding: 8px 14px;
+    background: var(--white);
+    border: 1px solid var(--line);
+    color: var(--ink);
+    cursor: pointer;
+}
+.gallery-controls button:hover { background: var(--blue-wash); }
+.gallery-position { font: .75rem/1.4 var(--mono); color: var(--muted); text-align: center; }
 .gallery-caption { margin-top: 14px; }
 
 /* Contact and footer */
@@ -260,6 +285,8 @@ header {
 .contact .section-label { justify-content: center; }
 .contact p { max-width: 480px; margin: 0 auto 24px; }
 .contact .section-description { margin: 8px auto 20px; }
+.contact .contact-email { margin: 14px auto 0; font-size: .9rem; color: var(--muted); }
+.contact-email a { text-decoration: underline; text-underline-offset: 3px; }
 footer { border-top: 1px solid var(--line); padding-block: 22px; }
 .footer-content { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
 
@@ -307,6 +334,8 @@ footer { border-top: 1px solid var(--line); padding-block: 22px; }
     .project-type { grid-column: 2; }
     .project-arrow { grid-column: 3; grid-row: 1; }
     .photography-gallery { columns: 1; }
+    .is-slider .gallery-photo img { height: clamp(200px, 42vh, 380px); }
+    .gallery-controls button { padding-inline: 10px; }
     .footer-content { flex-direction: column; text-align: center; }
 }
 @media (prefers-reduced-motion: reduce) {
