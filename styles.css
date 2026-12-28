@@ -224,21 +224,17 @@ header {
 }
 .achievement-card h3 {
     font-family: var(--sans);
-    font-weight: 700;
+    font-weight: 600;
     font-size: clamp(.85rem, 2vw, 1.7rem);
-    line-height: 1.2;
-    letter-spacing: -.025em;
-    color: #1e3543;
+    line-height: 1.15;
+    letter-spacing: -.045em;
+    color: var(--ink);
     margin: 0;
 }
 .achievement-meta, .achievement-organiser {
     font: 400 clamp(.6rem, 1vw, .75rem)/1.5 var(--mono);
     color: #405966;
 }
-.achievement-details { font-size: clamp(.7rem, 1.2vw, .9rem); line-height: 1.5; }
-.achievement-details summary { cursor: pointer; color: #405966; }
-.achievement-details p { margin-top: 8px; }
-.achievement-card:has(details[open]) { aspect-ratio: auto; }
 .achievement-document {
     margin-top: auto;
     padding-top: 6px;
