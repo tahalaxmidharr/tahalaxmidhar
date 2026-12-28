@@ -269,79 +269,52 @@
                     </div>
                 </div>
 
-                <!-- ICSE BOARD RESULT -->
-                <div class="education-card reveal">
-
-                    <div class="education-year mono">
-                        2026
-                    </div>
-
-                    <div class="education-details">
-
+                <div class="achievement-grid">
+                    <article class="achievement-card">
+                        <p class="achievement-result">92%</p>
                         <h3>ICSE Board Examinations</h3>
+                        <p class="achievement-meta">2026 · Academic Milestone</p>
+                        <p class="achievement-organiser">ICSE</p>
+                        <details class="achievement-details">
+                            <summary>Details</summary>
+                            <p>Successfully completed the ICSE Board Examinations, securing an overall score of 92%. A milestone marking the completion of my secondary education.</p>
+                        </details>
+                        <a class="achievement-document" href="documents/result_10.png"
+                           target="_blank" rel="noopener noreferrer">View Board Result ↗</a>
+                    </article>
 
-                        <p class="education-institution">
-                            Academic Milestone
-                        </p>
-
-                        <p>
-                            Successfully completed the ICSE Board
-                            Examinations, securing an overall score
-                            of 92%. A milestone marking the completion
-                            of my secondary education.
-                        </p>
-
-                        <span class="mono">92% · ICSE</span>
-
-                        <div class="milestone-documents">
-
-                            <span class="mono">SUPPORTING DOCUMENTS</span>
-
-                            <div class="document-links">
-
-                                <a href="documents/result_10.png"
-                                  target="_blank"
-                                  rel="noopener noreferrer">
-                                    View Board Result ↗
-                                </a>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- COMPETITIONS & PARTICIPATION -->
-                <div class="education-card reveal">
-
-                    <div class="education-year mono">
-                        2026
-                    </div>
-
-                    <div class="education-details">
-
+                    <article class="achievement-card">
+                        <p class="achievement-result">Participation / Experience</p>
                         <h3>World Robotics Olympiad 2025</h3>
-
-                        <p class="education-institution">
-                            Cleared Round 1 - Virtual Round
-                            Attempted Round 2 - Regional Round
-                        </p>
-
-                        <p>
-                            Me and my team created a device which can be attached into
-                            any normal cart, transforming it into an autonomous human following 
-                            smart cart. As a team member, I contributed in the areas of robot navigation, project
-                            architecture, computer vision, and many other areas. Go to 'projects' to find more information.
-                        </p>
-
-                        <span class="mono">PARTICIPATION / EXPERIENCE</span>
-
-                    </div>
-
+                        <p class="achievement-meta">2026</p>
+                        <details class="achievement-details">
+                            <summary>Details</summary>
+                            <p>Cleared Round 1 - Virtual Round. Attempted Round 2 - Regional Round.</p>
+                            <p>Me and my team created a device which can be attached into any normal cart, transforming it into an autonomous human following smart cart. As a team member, I contributed in the areas of robot navigation, project architecture, computer vision, and many other areas. Go to 'projects' to find more information.</p>
+                        </details>
+                        <!-- Add the document href and remove aria-disabled when available. -->
+                        <a class="achievement-document" target="_blank" rel="noopener noreferrer"
+                           aria-disabled="true">Add document link</a>
+                    </article>
                 </div>
 
+                <!-- Copy the article inside this template into achievement-grid.
+                     Add achievement-card--enchanted to highlight a card.
+                     Replace the fields, add href, and remove aria-disabled. -->
+                <template id="achievement-card-template">
+                    <article class="achievement-card">
+                        <p class="achievement-result">Achievement title</p>
+                        <h3>Competition or activity name</h3>
+                        <p class="achievement-meta">Year</p>
+                        <p class="achievement-organiser">Organising institution</p>
+                        <details class="achievement-details">
+                            <summary>Details</summary>
+                            <p>Achievement description</p>
+                        </details>
+                        <a class="achievement-document" target="_blank" rel="noopener noreferrer"
+                           aria-disabled="true">View Document</a>
+                    </article>
+                </template>
             </div>
 
         </section>

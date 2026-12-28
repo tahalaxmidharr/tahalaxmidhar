@@ -188,13 +188,120 @@ header {
     border-left: 4px solid var(--blue);
 }
 .education-card + .education-card { margin-top: 14px; border-left-color: var(--green); }
-#achievements .education-card { border-left-color: var(--yellow); }
 .education-details h3 { font-size: clamp(1.5rem, 2.5vw, 2rem); margin-bottom: 8px; }
 .education-details .education-institution { color: var(--ink); font-weight: 600; margin-bottom: 10px; }
 .education-details > .mono { display: inline-block; margin-top: 16px; }
 .milestone-documents { margin-top: 20px; }
 .document-links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 8px; }
 .document-links a { text-decoration: underline; text-underline-offset: 4px; font-size: .9rem; }
+
+/* Achievements */
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 16px;
+    align-items: stretch;
+}
+.achievement-card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+    min-width: 0;
+    min-height: 238px;
+    padding: 20px 16px;
+    color: #fff;
+    background: linear-gradient(145deg, #175b91 0%, #0879c9 58%, #145483 100%);
+    border: 1px solid #66c8ed;
+    box-shadow: inset 0 2px 0 rgba(188, 236, 255, .65),
+                inset 2px 0 0 rgba(140, 232, 255, .25),
+                0 3px 8px rgba(19, 70, 105, .12);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+.achievement-card::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    right: 0;
+    width: 74px;
+    height: 65px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, .28), rgba(140, 232, 255, .08));
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 75% 100%, 75% 75%, 50% 75%, 50% 50%, 25% 50%, 25% 25%, 0 25%);
+    pointer-events: none;
+}
+.achievement-card:hover, .achievement-card:focus-within {
+    transform: translateY(-3px);
+    box-shadow: inset 0 2px 0 rgba(188, 236, 255, .7),
+                0 8px 20px rgba(19, 91, 145, .23);
+}
+.achievement-card .achievement-result {
+    font: 500 .7rem/1.4 var(--mono);
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    color: #d1f3ff;
+}
+.achievement-card h3 {
+    font-size: clamp(1.2rem, 1.7vw, 1.6rem);
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+.achievement-meta, .achievement-organiser {
+    font: 400 .75rem/1.5 var(--mono);
+    color: #e0f4ff;
+    overflow-wrap: anywhere;
+}
+.achievement-details { font-size: .88rem; line-height: 1.5; }
+.achievement-details summary { cursor: pointer; color: #e0f4ff; }
+.achievement-details p { margin-top: 8px; }
+.achievement-document {
+    margin-top: auto;
+    padding-top: 10px;
+    font-size: .85rem;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.achievement-document[href]:hover { color: #bcecff; }
+.achievement-document[aria-disabled="true"] { color: #d1f3ff; text-decoration: none; font-weight: 400; }
+.achievement-card :focus-visible { outline-color: #fff; }
+
+/* Add this class to any card to give it an enchanted finish. */
+.achievement-card--enchanted {
+    background: linear-gradient(145deg, #155b95, #096fac 48%, #17518b);
+    border-color: #8ce8ff;
+    box-shadow: inset 0 2px 0 #bcecff, 0 0 15px rgba(36, 127, 192, .3);
+}
+.achievement-card--enchanted::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: -25% auto -25% 0;
+    width: 38%;
+    background: linear-gradient(90deg, transparent, rgba(140, 232, 255, .2), rgba(211, 183, 255, .14), transparent);
+    transform: translateX(-180%) skewX(-18deg);
+    animation: achievement-shimmer 8s ease-in-out infinite;
+    pointer-events: none;
+}
+@keyframes achievement-shimmer {
+    0%, 25% { transform: translateX(-180%) skewX(-18deg); }
+    65%, 100% { transform: translateX(400%) skewX(-18deg); }
+}
+@media (max-width: 1000px) {
+    .achievement-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+    .achievement-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .achievement-card { padding: 15px 12px; min-height: 205px; }
+    .achievement-card h3 { font-size: 1.15rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .achievement-card--enchanted::after { animation: none; }
+    .achievement-card:hover, .achievement-card:focus-within { transform: none; }
+}
 
 /* Fields and projects */
 .exploration-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
