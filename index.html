@@ -15,7 +15,7 @@
 
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="styles.css?v=mobile-2">
+    <link rel="stylesheet" href="styles.css?v=gallery-2">
 </head>
 
 <body>
@@ -1013,116 +1013,186 @@
 
         </div>
 
-        <!-- PHOTOGRAPHY SLIDER -->
-        <div class="gallery-frame reveal" id="photo-slider">
+        <!-- Responsive photography collage -->
+        <div class="gallery-frame">
 
             <div class="photography-gallery" id="creative">
                 <a href="images/photo1.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo1.jpg" alt="Sunlight over railway tracks beside a wooded hillside" width="3072" height="4096" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo1-480.jpg"
+                         srcset="images/gallery/photo1-480.jpg 480w, images/gallery/photo1-960.jpg 960w"
+                         sizes="(max-width: 800px) 100vw, (max-width: 1100px) 50vw, 550px" alt="Sunlight over railway tracks beside a wooded hillside" width="3072" height="4096"
+                         loading="eager" fetchpriority="high" decoding="async">
                 </a>
 
                 <a href="images/photo2.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo2.jpg" alt="Palm trees along the water beneath a cloudy sky" width="1476" height="1271" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo2-480.jpg"
+                         srcset="images/gallery/photo2-480.jpg 480w, images/gallery/photo2-960.jpg 960w"
+                         sizes="(max-width: 800px) 50vw, (max-width: 1100px) 50vw, 550px" alt="Palm trees along the water beneath a cloudy sky" width="1476" height="1271"
+                         loading="eager" decoding="async">
                 </a>
 
                 <a href="images/photo3.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo3.jpg" alt="A colorful market lane under a patterned canopy" width="2448" height="3264" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo3-480.jpg"
+                         srcset="images/gallery/photo3-480.jpg 480w, images/gallery/photo3-960.jpg 960w"
+                         sizes="(max-width: 800px) 50vw, (max-width: 1100px) 34vw, 365px" alt="A colorful market lane under a patterned canopy" width="2448" height="3264"
+                         loading="eager" decoding="async">
                 </a>
 
                 <a href="images/photo4.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo4.jpg" alt="A tree-lined paved walkway" width="3264" height="2448" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo4-480.jpg"
+                         srcset="images/gallery/photo4-480.jpg 480w, images/gallery/photo4-960.jpg 960w"
+                         sizes="(max-width: 800px) 50vw, (max-width: 1100px) 34vw, 365px" alt="A tree-lined paved walkway" width="3264" height="2448"
+                         loading="lazy" decoding="async">
                 </a>
 
                 <a href="images/photo5.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo5.jpg" alt="People browsing a brightly lit market stall" width="4096" height="3072" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo5-480.jpg"
+                         srcset="images/gallery/photo5-480.jpg 480w, images/gallery/photo5-960.jpg 960w"
+                         sizes="(max-width: 800px) 50vw, (max-width: 1100px) 34vw, 365px" alt="People browsing a brightly lit market stall" width="4096" height="3072"
+                         loading="lazy" decoding="async">
                 </a>
 
                 <a href="images/photo6.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo6.jpg" alt="A bird silhouetted against pastel clouds" width="3072" height="4096" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo6-480.jpg"
+                         srcset="images/gallery/photo6-480.jpg 480w, images/gallery/photo6-960.jpg 960w"
+                         sizes="(max-width: 800px) 100vw, (max-width: 1100px) 50vw, 550px" alt="A bird silhouetted against pastel clouds" width="3072" height="4096"
+                         loading="lazy" decoding="async">
                 </a>
 
                 <a href="images/photo7.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo7.jpg" alt="A cat on a wall beneath overhead wires" width="3072" height="4096" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo7-480.jpg"
+                         srcset="images/gallery/photo7-480.jpg 480w, images/gallery/photo7-960.jpg 960w"
+                         sizes="(max-width: 800px) 50vw, (max-width: 1100px) 50vw, 550px" alt="A cat on a wall beneath overhead wires" width="3072" height="4096"
+                         loading="lazy" decoding="async">
                 </a>
 
                 <a href="images/photo8.jpeg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo8.jpeg" alt="People walking through a stone archway" width="5184" height="3456" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo8-480.jpg"
+                         srcset="images/gallery/photo8-480.jpg 480w, images/gallery/photo8-960.jpg 960w"
+                         sizes="(max-width: 800px) 50vw, (max-width: 1100px) 34vw, 365px" alt="People walking through a stone archway" width="5184" height="3456"
+                         loading="lazy" decoding="async">
                 </a>
 
                 <a href="images/photo9.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo9.jpg" alt="A floral decoration surrounded by hanging garlands" width="3072" height="3536" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo9-480.jpg"
+                         srcset="images/gallery/photo9-480.jpg 480w, images/gallery/photo9-960.jpg 960w"
+                         sizes="(max-width: 800px) 50vw, (max-width: 1100px) 34vw, 365px" alt="A floral decoration surrounded by hanging garlands" width="3072" height="3536"
+                         loading="lazy" decoding="async">
                 </a>
 
                 <a href="images/photo10.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo10.jpg" alt="Shelves filled with colorful books" width="3264" height="2195" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo10-480.jpg"
+                         srcset="images/gallery/photo10-480.jpg 480w, images/gallery/photo10-960.jpg 960w"
+                         sizes="(max-width: 800px) 50vw, (max-width: 1100px) 34vw, 365px" alt="Shelves filled with colorful books" width="3264" height="2195"
+                         loading="lazy" decoding="async">
                 </a>
 
                 <a href="images/photo11.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo11.jpg" alt="Escalators inside a shopping mall atrium" width="4096" height="3072" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo11-480.jpg"
+                         srcset="images/gallery/photo11-480.jpg 480w, images/gallery/photo11-960.jpg 960w"
+                         sizes="(max-width: 800px) 100vw, (max-width: 1100px) 50vw, 550px" alt="Escalators inside a shopping mall atrium" width="4096" height="3072"
+                         loading="lazy" decoding="async">
                 </a>
 
                 <a href="images/photo12.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo12.jpg" alt="Small lights arranged across a dark ceiling" width="3072" height="4096" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo12-480.jpg"
+                         srcset="images/gallery/photo12-480.jpg 480w, images/gallery/photo12-960.jpg 960w"
+                         sizes="(max-width: 800px) 50vw, (max-width: 1100px) 50vw, 550px" alt="Small lights arranged across a dark ceiling" width="3072" height="4096"
+                         loading="lazy" decoding="async">
                 </a>
 
                 <a href="images/photo13.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo13.jpg" alt="A yellow building seen from below" width="3072" height="3185" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo13-480.jpg"
+                         srcset="images/gallery/photo13-480.jpg 480w, images/gallery/photo13-960.jpg 960w"
+                         sizes="(max-width: 800px) 50vw, (max-width: 1100px) 34vw, 365px" alt="A yellow building seen from below" width="3072" height="3185"
+                         loading="lazy" decoding="async">
                 </a>
 
                 <a href="images/photo14.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo14.jpg" alt="A waterfall descending a rocky green hillside" width="3072" height="2274" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo14-480.jpg"
+                         srcset="images/gallery/photo14-480.jpg 480w, images/gallery/photo14-960.jpg 960w"
+                         sizes="(max-width: 800px) 50vw, (max-width: 1100px) 34vw, 365px" alt="A waterfall descending a rocky green hillside" width="3072" height="2274"
+                         loading="lazy" decoding="async">
                 </a>
 
                 <a href="images/photo15.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo15.jpg" alt="A coastline beneath a blue sky" width="3072" height="4096" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo15-480.jpg"
+                         srcset="images/gallery/photo15-480.jpg 480w, images/gallery/photo15-960.jpg 960w"
+                         sizes="(max-width: 800px) 50vw, (max-width: 1100px) 34vw, 365px" alt="A coastline beneath a blue sky" width="3072" height="4096"
+                         loading="lazy" decoding="async">
                 </a>
 
                 <a href="images/photo16.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo16.jpg" alt="A statue in a palm-lined public square" width="1963" height="2880" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo16-480.jpg"
+                         srcset="images/gallery/photo16-480.jpg 480w, images/gallery/photo16-960.jpg 960w"
+                         sizes="(max-width: 800px) 100vw, (max-width: 1100px) 50vw, 550px" alt="A statue in a palm-lined public square" width="1963" height="2880"
+                         loading="lazy" decoding="async">
                 </a>
 
                 <a href="images/photo17.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo17.jpg" alt="A historic stone building beneath a tree canopy" width="3072" height="4096" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo17-480.jpg"
+                         srcset="images/gallery/photo17-480.jpg 480w, images/gallery/photo17-960.jpg 960w"
+                         sizes="(max-width: 800px) 50vw, (max-width: 1100px) 50vw, 550px" alt="A historic stone building beneath a tree canopy" width="3072" height="4096"
+                         loading="lazy" decoding="async">
                 </a>
 
                 <a href="images/photo18.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo18.jpg" alt="Palm trees silhouetted against colorful clouds" width="3072" height="4096" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo18-480.jpg"
+                         srcset="images/gallery/photo18-480.jpg 480w, images/gallery/photo18-960.jpg 960w"
+                         sizes="(max-width: 800px) 50vw, (max-width: 1100px) 34vw, 365px" alt="Palm trees silhouetted against colorful clouds" width="3072" height="4096"
+                         loading="lazy" decoding="async">
                 </a>
 
                 <a href="images/photo19.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo19.jpg" alt="Boats on the water near a wooded shore" width="4096" height="3072" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo19-480.jpg"
+                         srcset="images/gallery/photo19-480.jpg 480w, images/gallery/photo19-960.jpg 960w"
+                         sizes="(max-width: 800px) 50vw, (max-width: 1100px) 34vw, 365px" alt="Boats on the water near a wooded shore" width="4096" height="3072"
+                         loading="lazy" decoding="async">
                 </a>
 
                 <a href="images/photo20.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo20.jpg" alt="A bicycle on the beach under a pastel sky" width="3072" height="4096" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo20-480.jpg"
+                         srcset="images/gallery/photo20-480.jpg 480w, images/gallery/photo20-960.jpg 960w"
+                         sizes="(max-width: 800px) 50vw, (max-width: 1100px) 34vw, 365px" alt="A bicycle on the beach under a pastel sky" width="3072" height="4096"
+                         loading="lazy" decoding="async">
                 </a>
 
                 <a href="images/photo21.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo21.jpg" alt="A church and white monument beneath a blue sky" width="2049" height="3050" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo21-480.jpg"
+                         srcset="images/gallery/photo21-480.jpg 480w, images/gallery/photo21-960.jpg 960w"
+                         sizes="(max-width: 800px) 100vw, (max-width: 1100px) 50vw, 550px" alt="A church and white monument beneath a blue sky" width="2049" height="3050"
+                         loading="lazy" decoding="async">
                 </a>
 
                 <a href="images/photo22.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo22.jpg" alt="A circular atrium viewed from below" width="3264" height="2448" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo22-480.jpg"
+                         srcset="images/gallery/photo22-480.jpg 480w, images/gallery/photo22-960.jpg 960w"
+                         sizes="(max-width: 800px) 50vw, (max-width: 1100px) 50vw, 550px" alt="A circular atrium viewed from below" width="3264" height="2448"
+                         loading="lazy" decoding="async">
                 </a>
 
                 <a href="images/photo23.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo23.jpg" alt="A corner of a library lined with bookshelves" width="2448" height="3264" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo23-480.jpg"
+                         srcset="images/gallery/photo23-480.jpg 480w, images/gallery/photo23-960.jpg 960w"
+                         sizes="(max-width: 800px) 50vw, (max-width: 1100px) 34vw, 365px" alt="A corner of a library lined with bookshelves" width="2448" height="3264"
+                         loading="lazy" decoding="async">
                 </a>
 
                 <a href="images/photo24.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo24.jpg" alt="A wooden walkway crossing a lily pond" width="3264" height="2448" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo24-480.jpg"
+                         srcset="images/gallery/photo24-480.jpg 480w, images/gallery/photo24-960.jpg 960w"
+                         sizes="(max-width: 800px) 50vw, (max-width: 1100px) 34vw, 365px" alt="A wooden walkway crossing a lily pond" width="3264" height="2448"
+                         loading="lazy" decoding="async">
                 </a>
 
                 <a href="images/photo25.jpg" class="gallery-photo" target="_blank" rel="noopener noreferrer">
-                    <img src="images/photo25.jpg" alt="Green lily pads and a pink flower on the water" width="2448" height="3121" loading="lazy" decoding="async">
+                    <img src="images/gallery/photo25-480.jpg"
+                         srcset="images/gallery/photo25-480.jpg 480w, images/gallery/photo25-960.jpg 960w"
+                         sizes="(max-width: 800px) 50vw, (max-width: 1100px) 34vw, 365px" alt="Green lily pads and a pink flower on the water" width="2448" height="3121"
+                         loading="lazy" decoding="async">
                 </a>
             </div>
 
-            <div class="gallery-controls" hidden>
-                <button type="button" class="gallery-previous" aria-label="Previous photo">← Previous</button>
-                <span class="gallery-position" role="status" aria-live="polite" aria-atomic="true"></span>
-                <button type="button" class="gallery-next" aria-label="Next photo">Next →</button>
-            </div>
         </div>
 
 
@@ -1194,7 +1264,7 @@
          JAVASCRIPT
     ================================== -->
 
-    <script src="script.js" defer></script>
+    <script src="script.js?v=gallery-2" defer></script>
 
 </body>
 </html>
