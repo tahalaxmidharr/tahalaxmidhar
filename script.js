@@ -25,6 +25,79 @@ if (nav && toggle && links) {
     window.matchMedia("(min-width: 801px)").addEventListener("change", closeMenu);
 }
 
+// Open gallery photographs in an accessible, keyboard-navigable dialog.
+const lightbox = document.querySelector(".gallery-lightbox");
+const galleryPhotos = [...document.querySelectorAll(".photography-gallery .gallery-photo")];
+
+if (lightbox && typeof lightbox.showModal === "function" && galleryPhotos.length) {
+    const image = lightbox.querySelector(".lightbox-image");
+    const position = lightbox.querySelector(".lightbox-position");
+    const message = lightbox.querySelector(".lightbox-message");
+    const closeButton = lightbox.querySelector(".lightbox-close");
+    const previous = lightbox.querySelector(".lightbox-previous");
+    const next = lightbox.querySelector(".lightbox-next");
+    let current = 0;
+    let opener = null;
+    let request = 0;
+
+    const showPhoto = (index) => {
+        current = (index + galleryPhotos.length) % galleryPhotos.length;
+        const link = galleryPhotos[current];
+        const preview = link.querySelector("img");
+        const thisRequest = ++request;
+        image.alt = preview.alt;
+        image.src = preview.currentSrc || preview.src;
+        position.textContent = `Photo ${current + 1} of ${galleryPhotos.length}`;
+        message.textContent = "Loading full resolution…";
+
+        // Keep the preview visible while the original loads.
+        const original = new Image();
+        original.onload = () => {
+            if (thisRequest !== request || !lightbox.open) return;
+            image.src = original.src;
+            message.textContent = "";
+        };
+        original.onerror = () => {
+            if (thisRequest === request) message.textContent = "Full-resolution photo could not be loaded.";
+        };
+        original.src = link.href;
+    };
+
+    galleryPhotos.forEach((link, index) => {
+        link.setAttribute("aria-haspopup", "dialog");
+        link.addEventListener("click", (event) => {
+            if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            opener = link;
+            lightbox.showModal();
+            document.body.classList.add("lightbox-open");
+            showPhoto(index);
+            closeButton.focus();
+        });
+    });
+
+    closeButton.addEventListener("click", () => lightbox.close());
+    previous.addEventListener("click", () => showPhoto(current - 1));
+    next.addEventListener("click", () => showPhoto(current + 1));
+    lightbox.addEventListener("keydown", (event) => {
+        if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+            event.preventDefault();
+            showPhoto(current + (event.key === "ArrowRight" ? 1 : -1));
+        }
+    });
+    lightbox.addEventListener("click", (event) => {
+        if (event.target === lightbox) lightbox.close();
+    });
+    lightbox.addEventListener("close", () => {
+        request++;
+        image.removeAttribute("src");
+        image.alt = "";
+        message.textContent = "";
+        document.body.classList.remove("lightbox-open");
+        if (opener) opener.focus({ preventScroll: true });
+    });
+}
+
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 if ("IntersectionObserver" in window && !reducedMotion.matches) {
     const observer = new IntersectionObserver((entries) => {
