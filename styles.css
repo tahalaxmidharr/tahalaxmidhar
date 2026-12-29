@@ -211,56 +211,55 @@ header {
     min-height: min-content;
     aspect-ratio: 1;
     padding: clamp(10px, 2.2vw, 28px);
-    color: #253b48;
-    background: #c8e2f0;
-    border: 1px solid #a5c8da;
+    color: var(--ink);
+    font-family: var(--sans);
+    background: #f5e9a7;
+    border: 1px solid #d8c979;
     border-radius: 8px;
     overflow-wrap: anywhere;
 }
 .achievement-card .achievement-result {
-    font: 500 clamp(.6rem, 1vw, .75rem)/1.4 var(--mono);
-    letter-spacing: .06em;
-    text-transform: uppercase;
-    color: #405966;
+    font: 400 clamp(.85rem, 1.3vw, 1.15rem)/1.3 var(--serif);
+    color: #594b24;
 }
 .achievement-card h3 {
-    font-family: var(--sans);
-    font-weight: 600;
+    font-family: var(--serif);
+    font-weight: 400;
     font-size: clamp(.85rem, 2vw, 1.7rem);
     line-height: 1.15;
-    letter-spacing: -.045em;
+    letter-spacing: normal;
     color: var(--ink);
     margin: 0;
 }
 .achievement-meta, .achievement-organiser {
-    font: 400 clamp(.6rem, 1vw, .75rem)/1.5 var(--mono);
-    color: #405966;
+    font: 400 clamp(.7rem, 1vw, .85rem)/1.5 var(--sans);
+    color: #514b35;
 }
 .achievement-description {
     font-family: var(--sans);
     font-size: clamp(.75rem, 1.2vw, .9rem);
     line-height: 1.5;
-    color: #253b48;
+    color: var(--ink);
 }
 .achievement-document {
     margin-top: auto;
     padding-top: 6px;
     font-size: clamp(.7rem, 1.2vw, .9rem);
     font-weight: 600;
-    color: #294d62;
+    color: #594b24;
     text-decoration: underline;
     text-underline-offset: 3px;
 }
-.achievement-document[href]:hover { color: #163b50; text-decoration-thickness: 2px; }
+.achievement-document[href]:hover { color: #382d13; text-decoration-thickness: 2px; }
 .achievement-document[aria-disabled="true"] {
-    color: #506b7a;
+    color: #625637;
     text-decoration: none;
     font-weight: 400;
 }
-.achievement-card :focus-visible { outline-color: #294d62; }
+.achievement-card :focus-visible { outline-color: #594b24; }
 
-/* Featured cards retain the same solid blue and use a stronger border. */
-.achievement-card--featured { border-color: #506b7a; border-width: 2px; }
+/* Featured cards retain the same solid yellow and use a stronger border. */
+.achievement-card--featured { border-color: #8c7530; border-width: 2px; }
 
 @media (max-width: 600px) {
     .achievement-grid { gap: 8px; }
