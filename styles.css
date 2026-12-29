@@ -197,9 +197,13 @@ header {
 
 /* Achievements */
 .achievement-grid {
+    --achievement-gap: clamp(10px, 2vw, 24px);
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: clamp(10px, 2vw, 24px);
+    /* Fit columns to the available space, with a maximum of three. */
+    grid-template-columns: repeat(auto-fit, minmax(
+        min(100%, max(280px, calc((100% - 2 * var(--achievement-gap)) / 3))), 1fr
+    ));
+    gap: var(--achievement-gap);
     align-items: stretch;
 }
 .achievement-card {
@@ -287,6 +291,10 @@ header {
         padding: 18px;
         border-radius: 8px;
     }
+}
+@media (pointer: coarse) and (max-device-width: 600px) {
+    .achievement-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+    .achievement-card { aspect-ratio: auto; min-height: 0; padding: 18px; }
 }
 
 /* Fields and projects */
